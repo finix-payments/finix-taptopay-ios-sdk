@@ -112,6 +112,9 @@ public struct TapToPayTransactionResult : Swift.Equatable, Swift.Sendable {
   public let transactionIdentifier: Swift.String?
   public let transferId: Swift.String?
   public let transferState: Swift.String?
+  public var isPending: Swift.Bool {
+    get
+  }
   public let approvalCode: Swift.String?
   public let traceId: Swift.String?
   #if compiler(>=5.3) && $NonescapableTypes

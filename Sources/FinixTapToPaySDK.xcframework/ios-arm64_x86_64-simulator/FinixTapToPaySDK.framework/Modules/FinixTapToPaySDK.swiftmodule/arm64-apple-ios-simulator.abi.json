@@ -3997,6 +3997,47 @@
           },
           {
             "kind": "Var",
+            "name": "isPending",
+            "printedName": "isPending",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16FinixTapToPaySDK0bcD17TransactionResultV9isPendingSbvp",
+            "mangledName": "$s16FinixTapToPaySDK0bcD17TransactionResultV9isPendingSbvp",
+            "moduleName": "FinixTapToPaySDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16FinixTapToPaySDK0bcD17TransactionResultV9isPendingSbvg",
+                "mangledName": "$s16FinixTapToPaySDK0bcD17TransactionResultV9isPendingSbvg",
+                "moduleName": "FinixTapToPaySDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "approvalCode",
             "printedName": "approvalCode",
             "children": [
@@ -6601,7 +6642,7 @@
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/TapToPayManager.swift",
       "kind": "Dictionary",
-      "offset": 40922,
+      "offset": 41860,
       "length": 3,
       "value": "[]"
     },
@@ -6636,28 +6677,28 @@
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Models\/TapToPayModels.swift",
       "kind": "StringLiteral",
-      "offset": 3295,
+      "offset": 3657,
       "length": 6,
       "value": "\"VISA\""
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Models\/TapToPayModels.swift",
       "kind": "StringLiteral",
-      "offset": 3328,
+      "offset": 3690,
       "length": 6,
       "value": "\"1234\""
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Models\/TapToPayModels.swift",
       "kind": "StringLiteral",
-      "offset": 3372,
+      "offset": 3734,
       "length": 21,
       "value": "\"**** **** **** 1234\""
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Models\/TapToPayModels.swift",
       "kind": "StringLiteral",
-      "offset": 3423,
+      "offset": 3785,
       "length": 8,
       "value": "\"CREDIT\""
     },

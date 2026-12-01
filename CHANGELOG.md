@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `TapToPayTransactionResult.isPending`: `true` when the transfer state is `PENDING`.
+
+### Changed
+
+- A transfer in the `PENDING` state now returns a result and emits `.success`. Before, the SDK threw `.transactionFailed("Transaction failed")` for `PENDING`, although the backend had created the transfer. The Finix backend can return `PENDING` for any refund. This matches the PAX SDK. A returned result now has `transferState` `SUCCEEDED` or `PENDING`. If your app treats every returned result as paid, check `isPending` first. `FAILED` and unknown states still throw `.transactionFailed`.
+
 ## [1.4.1] - 2026-11-09
 
 ### Added

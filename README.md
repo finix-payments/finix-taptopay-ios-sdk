@@ -246,7 +246,9 @@ The SDK re-prepares the reader after every transaction, as Apple requires — yo
 
 ### Result
 
-`TapToPayTransactionResult` carries `amount`, `currency`, `cardBrand`, `last4`, `maskedCardNumber`, `cardType`, `emvData`, `timestamp`, `approvalCode`, `traceId`, Finix's `transferId` and `transferState` (`SUCCEEDED`, `FAILED`, `PENDING`), plus Apple's `readerIdentifier` and `transactionIdentifier`.
+`TapToPayTransactionResult` carries `amount`, `currency`, `cardBrand`, `last4`, `maskedCardNumber`, `cardType`, `emvData`, `timestamp`, `approvalCode`, `traceId`, Finix's `transferId` and `transferState` (`SUCCEEDED` or `PENDING`), plus Apple's `readerIdentifier` and `transactionIdentifier`.
+
+A `FAILED` transfer throws `TapToPayError.transactionFailed`. It does not return a result. A `PENDING` transfer returns a result, and `isPending` is `true`. Any refund can return `PENDING`. A pending transfer is accepted but not final. Check `isPending` before you show the transfer as paid.
 
 Keep `readerIdentifier` and `transactionIdentifier` on your receipts or logs — Apple requires them when raising a support case.
 
