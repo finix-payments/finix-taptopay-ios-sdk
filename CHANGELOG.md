@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- The SDK sends five client headers on every Finix API request: `X-Finix-App-Version` (the `CFBundleShortVersionString` of your app), `X-Finix-Referrer-Source-Version` (the SDK version), `X-Finix-Client-Platform` (`ios`), `X-Finix-OS-Version` (for example `18.2`) and `X-Finix-Device-Model` (the hardware model identifier, for example `iPhone15,2`). The headers carry no personal data. You do not need to change your integration.
+
 ## [1.4.2] - 2026-12-01
 
 ### Added
