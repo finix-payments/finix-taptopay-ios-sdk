@@ -6544,49 +6544,49 @@
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/SecureHTTPClient.swift",
       "kind": "StringLiteral",
-      "offset": 9922,
+      "offset": 10363,
       "length": 12,
       "value": "\"[REDACTED]\""
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/SecureHTTPClient.swift",
       "kind": "Array",
-      "offset": 9981,
+      "offset": 10422,
       "length": 54,
       "value": "[\"authorization\", \"x-api-key\", \"cookie\", \"set-cookie\"]"
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/SecureHTTPClient.swift",
       "kind": "Array",
-      "offset": 10083,
+      "offset": 10524,
       "length": 23,
       "value": "[\"encrypted_card_data\"]"
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/SecureHTTPClient.swift",
       "kind": "Array",
-      "offset": 10157,
+      "offset": 10598,
       "length": 31,
       "value": "[\"token\", \"password\", \"secret\"]"
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/SecureHTTPClient.swift",
       "kind": "Dictionary",
-      "offset": 14119,
+      "offset": 14560,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/SecureHTTPClient.swift",
       "kind": "Dictionary",
-      "offset": 15218,
+      "offset": 15659,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/SecureHTTPClient.swift",
       "kind": "Dictionary",
-      "offset": 16181,
+      "offset": 16622,
       "length": 3,
       "value": "[]"
     },

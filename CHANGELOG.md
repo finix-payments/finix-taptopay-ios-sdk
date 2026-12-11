@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The SDK sends five client headers on every Finix API request: `X-Finix-App-Version` (the `CFBundleShortVersionString` of your app), `X-Finix-Referrer-Source-Version` (the SDK version), `X-Finix-Client-Platform` (`ios`), `X-Finix-OS-Version` (for example `18.2`) and `X-Finix-Device-Model` (the hardware model identifier, for example `iPhone15,2`). The headers carry no personal data. You do not need to change your integration.
 
+### Changed
+
+- The `Response status:` log now also carries the request path and the `logref` in its message, for example `Response status: 200 /card_reader/transfers [logref: 8f1c2e7a-…]`. The path has no host and no query string.
+
+### Fixed
+
+- `TapToPayError.logref` and the `logref` log attribute held the ID twice (`<id>, <id>`) for responses that carry the `x-request-id` header twice. They now hold it once.
+
 ## [1.4.2] - 2026-12-01
 
 ### Added
