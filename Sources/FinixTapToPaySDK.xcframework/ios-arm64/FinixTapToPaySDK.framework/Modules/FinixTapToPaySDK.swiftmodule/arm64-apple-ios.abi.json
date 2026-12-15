@@ -6735,7 +6735,7 @@
       "kind": "StringLiteral",
       "offset": 281,
       "length": 7,
-      "value": "\"1.4.2\""
+      "value": "\"1.4.3\""
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Models\/TapToPayModels.swift",
