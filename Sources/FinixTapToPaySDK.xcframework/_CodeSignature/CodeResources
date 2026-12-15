@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/FinixTapToPaySDK.framework/FinixTapToPaySDK</key>
 		<data>
-		kmdoaCeYEJIhm9zYKw/CEtm8LO4=
+		tT/B3rJkk4AUWVMMjawu+XOmbRo=
 		</data>
 		<key>ios-arm64/FinixTapToPaySDK.framework/Headers/FinixTapToPaySDK-Swift.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/FinixTapToPaySDK.framework/Modules/FinixTapToPaySDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		FlvgAkbtaIvAg2jaBjd3DDyslDI=
+		s/cce7D7lbf4lJ0c7QGPQQ38gdg=
 		</data>
 		<key>ios-arm64/FinixTapToPaySDK.framework/Modules/FinixTapToPaySDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64/dSYMs/FinixTapToPaySDK.framework.dSYM/Contents/Resources/DWARF/FinixTapToPaySDK</key>
 		<data>
-		PMhhJ56cVdvRf2cgSH+TwBHhUYY=
+		MbLz/rSkxASF0ragOWt+ytpa6O0=
 		</data>
 		<key>ios-arm64/dSYMs/FinixTapToPaySDK.framework.dSYM/Contents/Resources/Relocations/aarch64/FinixTapToPaySDK.yml</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FinixTapToPaySDK.framework/FinixTapToPaySDK</key>
 		<data>
-		3NAOF0KP4enmgX5DmM5TVLAuOYc=
+		Q3mdDh/pqqTcmzhyNoiQD0cHTO0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FinixTapToPaySDK.framework/Headers/FinixTapToPaySDK-Swift.h</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FinixTapToPaySDK.framework/Modules/FinixTapToPaySDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		PvOE09atEbbbuyoGrRRgjMYhXLY=
+		qq96LTbqaOybo3ASX9PgXRW38mE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FinixTapToPaySDK.framework/Modules/FinixTapToPaySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FinixTapToPaySDK.framework/Modules/FinixTapToPaySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		PvOE09atEbbbuyoGrRRgjMYhXLY=
+		qq96LTbqaOybo3ASX9PgXRW38mE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FinixTapToPaySDK.framework/Modules/FinixTapToPaySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -110,7 +110,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/FinixTapToPaySDK.framework.dSYM/Contents/Resources/DWARF/FinixTapToPaySDK</key>
 		<data>
-		ziJmtCJJrnyJ4K3GvLSJXOGv2tg=
+		oVEX5a4wfrYeMGXD7CBi1cQV15w=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/FinixTapToPaySDK.framework.dSYM/Contents/Resources/Relocations/aarch64/FinixTapToPaySDK.yml</key>
 		<data>
@@ -127,11 +127,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			kmdoaCeYEJIhm9zYKw/CEtm8LO4=
+			tT/B3rJkk4AUWVMMjawu+XOmbRo=
 			</data>
 			<key>hash2</key>
 			<data>
-			0nHpcjzUoyGoAzxPrZygIxK7YSsu/uzxPO5Qxrt1Pnc=
+			z63+t7SmGjTz2E3q8Y1Csf0PyLa6OjGcs49hdmM5wZ8=
 			</data>
 		</dict>
 		<key>ios-arm64/FinixTapToPaySDK.framework/Headers/FinixTapToPaySDK-Swift.h</key>
@@ -160,11 +160,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			FlvgAkbtaIvAg2jaBjd3DDyslDI=
+			s/cce7D7lbf4lJ0c7QGPQQ38gdg=
 			</data>
 			<key>hash2</key>
 			<data>
-			/yU8wwkObvwpC32jGUsve78uUDMX5VqnCULf0/ginzQ=
+			Hf2JiGJtYBAlCt9mMEuPP9Cj+VhH14kcZnklO1L3aJs=
 			</data>
 		</dict>
 		<key>ios-arm64/FinixTapToPaySDK.framework/Modules/FinixTapToPaySDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -237,11 +237,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			PMhhJ56cVdvRf2cgSH+TwBHhUYY=
+			MbLz/rSkxASF0ragOWt+ytpa6O0=
 			</data>
 			<key>hash2</key>
 			<data>
-			gHTemCoEtELG73htGSUcAS0EbJlm8oKYZX0oqnpxpIU=
+			Ug+U3SlSeeTXXZjcfpYz2O6X31hr4ifoHzda4A6+bLw=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/FinixTapToPaySDK.framework.dSYM/Contents/Resources/Relocations/aarch64/FinixTapToPaySDK.yml</key>
@@ -259,11 +259,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			3NAOF0KP4enmgX5DmM5TVLAuOYc=
+			Q3mdDh/pqqTcmzhyNoiQD0cHTO0=
 			</data>
 			<key>hash2</key>
 			<data>
-			j3a2sDVMrQyrM0Fv9LWwvJJWKBkszJqfWCclP+HhVf0=
+			SPq3CHLcnZs5IKerC6e3CZ4tyf6PgVYPyYfw5wCn6uw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FinixTapToPaySDK.framework/Headers/FinixTapToPaySDK-Swift.h</key>
@@ -292,11 +292,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			PvOE09atEbbbuyoGrRRgjMYhXLY=
+			qq96LTbqaOybo3ASX9PgXRW38mE=
 			</data>
 			<key>hash2</key>
 			<data>
-			WldvnZDFVP+PTalgx3m7qY5WMWicKiHvIxmXYmJ+Y5E=
+			UKPAUfWqOl2gbngG8KT3H1OsU76gNhpx+ufzKdqaph4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FinixTapToPaySDK.framework/Modules/FinixTapToPaySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -336,11 +336,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			PvOE09atEbbbuyoGrRRgjMYhXLY=
+			qq96LTbqaOybo3ASX9PgXRW38mE=
 			</data>
 			<key>hash2</key>
 			<data>
-			WldvnZDFVP+PTalgx3m7qY5WMWicKiHvIxmXYmJ+Y5E=
+			UKPAUfWqOl2gbngG8KT3H1OsU76gNhpx+ufzKdqaph4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FinixTapToPaySDK.framework/Modules/FinixTapToPaySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -413,11 +413,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ziJmtCJJrnyJ4K3GvLSJXOGv2tg=
+			oVEX5a4wfrYeMGXD7CBi1cQV15w=
 			</data>
 			<key>hash2</key>
 			<data>
-			ob5qsTQRnt0j6nOKFTVZprzT3KK6sZQYyeLYutb/ces=
+			veYUP/fdoeP3vUZSuIrw7m4sFmXz52gnUNe/wT1Rju8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/FinixTapToPaySDK.framework.dSYM/Contents/Resources/Relocations/aarch64/FinixTapToPaySDK.yml</key>

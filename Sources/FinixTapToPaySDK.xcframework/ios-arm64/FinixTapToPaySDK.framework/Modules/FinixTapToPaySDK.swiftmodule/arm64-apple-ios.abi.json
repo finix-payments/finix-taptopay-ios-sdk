@@ -6642,35 +6642,35 @@
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/TapToPayLogger.swift",
       "kind": "StringLiteral",
-      "offset": 2417,
+      "offset": 2677,
       "length": 32,
       "value": "\"FinixTapToPaySDKDatadogAdapter\""
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/TapToPayLogger.swift",
       "kind": "BooleanLiteral",
-      "offset": 3585,
+      "offset": 4110,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/TapToPayLogger.swift",
       "kind": "StringLiteral",
-      "offset": 7591,
+      "offset": 8849,
       "length": 37,
       "value": "\"pub955758c645eb9f4643f15afe68f18d78\""
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/TapToPayLogger.swift",
       "kind": "StringLiteral",
-      "offset": 7666,
+      "offset": 8924,
       "length": 18,
       "value": "\"FinixTapToPaySDK\""
     },
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/TapToPayLogger.swift",
       "kind": "StringLiteral",
-      "offset": 7721,
+      "offset": 8979,
       "length": 20,
       "value": "\"finix-taptopay-sdk\""
     },
@@ -6768,7 +6768,7 @@
     {
       "filePath": "\/Users\/runner\/work\/taptopay-ios-sdk\/taptopay-ios-sdk\/FinixTapToPaySDK\/Internal\/TapToPayMidResolver.swift",
       "kind": "StringLiteral",
-      "offset": 6208,
+      "offset": 8133,
       "length": 19,
       "value": "\"processor_details\""
     },
